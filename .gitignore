@@ -1,27 +1,27 @@
-# --- Dependencias ---
+# --- Dependencies ---
 node_modules/
 .pnp
 .pnp.js
 
-# --- Compilación (TypeScript) ---
+# --- Compilation (TypeScript) ---
 dist/
 build/
 *.tsbuildinfo
 
-# --- Variables de Entorno (SEGURIDAD) ---
+# --- Enviroments (Security) ---
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
-# --- Logs ---
+# --- Enviroments (Security) ---
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 logs
 *.log
 
-# --- Otros ---
+# --- Others ---
 .DS_Store
 .vscode/
